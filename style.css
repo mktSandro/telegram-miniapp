@@ -4,6 +4,7 @@ body {
   padding: 20px;
   background: #f4f4f9;
 }
+
 button {
   padding: 10px 20px;
   border: none;
@@ -11,4 +12,7 @@ button {
   color: white;
   border-radius: 8px;
   cursor: pointer;
+}
+button:hover {
+  background: #006699;
 }
